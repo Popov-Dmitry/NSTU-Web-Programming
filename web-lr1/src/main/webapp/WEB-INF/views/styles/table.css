@@ -1,0 +1,62 @@
+body {
+    background-color: bisque;
+}
+
+table {
+    background-color: aliceblue;
+    border-collapse: collapse;
+    border: 3px solid black;
+    width: 90%;
+    height: 200px;
+}
+
+td {
+    border: 2px solid black;
+    text-align: center;
+}
+
+ol {
+    font-size: 30px;
+    margin-left: 50%;
+    alignment: center;
+    font-stretch: extra-expanded;
+}
+
+input {
+    font-size: 20px;
+    font-family: "Comic Sans MS", cursive;
+}
+
+p {
+    font-size: 30px;
+}
+
+form {
+    margin-left: 30px;
+    font-size: 25px;
+}
+
+a {
+    transition: 0.4s ease-in-out;
+}
+
+a:visited {
+    color: blueviolet;
+}
+
+a:link {
+    color: cyan;
+}
+
+#table {
+    margin-top: 10px;
+    margin-left: 30px;
+    color: blue;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+#home {
+    margin-left: 80%;
+    font-style: italic;
+}
