@@ -1,0 +1,64 @@
+.box{
+    position: relative; /* relative означает, что элемент позиционируется относительно своего нормального положения */
+    margin: auto; /* display: block; и margin: auto;, чтобы автоматически отцентрировывают поле по горизонтали */
+    display: block;
+    margin-top: 8%; /* чтобы опустить поле на 8% */
+                    /* Поскольку мы специально настраиваем top, это не отразится на наших предыдущих отступах, заданных через margin:auto */
+    width: 200px;
+    height: 200px;
+    background: none;
+}
+
+/* Теперь, когда поле настроено, все остальные div будут вложены в него. Это важно,
+потому что когда мы будем назначать абсолютные положения в процентах, это расположит div на столько же процентов от поля, но не от body.
+Этот же принцип будет работать и с высотой и шириной. */
+
+.top-square-outside{
+    position: absolute;
+    top: 0%; /* в 0% от верхнего края поля  */
+    left: 0%; /* в 0% — от левого */
+    width: 50%; /* Ширина div — 50% от ширины поля */
+    height: 50%; /* высота — 50% от высоты поля */
+    background: white;
+    border-radius: 20%; /* округление углов */
+    border: solid 1.5px black; /* solid: рамка - сплошная линия */
+}
+
+.top-square-inside{
+
+    position: relative;
+    margin-left: auto;
+    margin-right: auto;
+    top: 1.25%;
+    width: 95%;
+    height: 95%;
+    background: #f89e55;
+    opacity: 0.85; /* Прозрачность, чем больше число - тем насыщеннее цвет */
+    border-radius: 20%;
+    border: solid 1.5px black;
+}
+
+.bottom-square-outside{
+    position: absolute;
+    top: 25%; /* в 0% от верхнего края поля  */
+    left: 25%; /* в 0% — от левого */
+    width: 50%; /* Ширина div — 50% от ширины поля */
+    height: 50%; /* высота — 50% от высоты поля */
+    background: white;
+    opacity: 0.75;
+    border-radius: 20%; /* округление углов */
+    border: solid 1.5px black; /* solid: рамка - сплошная линия */
+}
+
+.bottom-square-inside{
+
+    position: relative;
+    margin-left: auto;
+    margin-right: auto;
+    top: 1.25%;
+    width: 95%;
+    height: 95%;
+    background: #8c5656;
+    border-radius: 20%;
+    border: solid 1.5px black;
+}
