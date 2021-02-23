@@ -1,0 +1,17 @@
+body {
+    background-color: bisque;
+}
+
+hr {
+    height: 2px;
+    border: 2px solid darkgreen;
+    background-color: green;
+}
+
+a:visited {
+    color: blueviolet;
+}
+
+a:link {
+    color: brown;
+}
