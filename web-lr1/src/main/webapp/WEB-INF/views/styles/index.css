@@ -23,8 +23,8 @@ a:link {
     display: block;
     margin-top: 8%; /* чтобы опустить поле на 8% */
     /* Поскольку мы специально настраиваем top, это не отразится на наших предыдущих отступах, заданных через margin:auto */
-    width: 200px;
-    height: 200px;
+    width: 400px;
+    height: 400px;
     background: none;
 }
 
