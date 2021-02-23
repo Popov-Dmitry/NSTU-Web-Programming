@@ -18,7 +18,7 @@ td {
 ol {
     font-size: 30px;
     margin-left: 50%;
-    alignment: center;
+    text-align: center;
     font-stretch: extra-expanded;
 }
 
