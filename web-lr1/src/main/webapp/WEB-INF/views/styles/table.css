@@ -1,64 +1,62 @@
-.box{
-    position: relative; /* relative означает, что элемент позиционируется относительно своего нормального положения */
-    margin: auto; /* display: block; и margin: auto;, чтобы автоматически отцентрировывают поле по горизонтали */
-    display: block;
-    margin-top: 8%; /* чтобы опустить поле на 8% */
-                    /* Поскольку мы специально настраиваем top, это не отразится на наших предыдущих отступах, заданных через margin:auto */
-    width: 200px;
+body {
+    background-color: bisque;
+}
+
+table {
+    background-color: aliceblue;
+    border-collapse: collapse;
+    border: 3px solid black;
+    width: 90%;
     height: 200px;
-    background: none;
 }
 
-/* Теперь, когда поле настроено, все остальные div будут вложены в него. Это важно,
-потому что когда мы будем назначать абсолютные положения в процентах, это расположит div на столько же процентов от поля, но не от body.
-Этот же принцип будет работать и с высотой и шириной. */
-
-.top-square-outside{
-    position: absolute;
-    top: 0%; /* в 0% от верхнего края поля  */
-    left: 0%; /* в 0% — от левого */
-    width: 50%; /* Ширина div — 50% от ширины поля */
-    height: 50%; /* высота — 50% от высоты поля */
-    background: white;
-    border-radius: 20%; /* округление углов */
-    border: solid 1.5px black; /* solid: рамка - сплошная линия */
+td {
+    border: 2px solid black;
+    text-align: center;
 }
 
-.top-square-inside{
-
-    position: relative;
-    margin-left: auto;
-    margin-right: auto;
-    top: 1.25%;
-    width: 95%;
-    height: 95%;
-    background: #f89e55;
-    opacity: 0.85; /* Прозрачность, чем больше число - тем насыщеннее цвет */
-    border-radius: 20%;
-    border: solid 1.5px black;
+ol {
+    font-size: 30px;
+    margin-left: 50%;
+    alignment: center;
+    font-stretch: extra-expanded;
 }
 
-.bottom-square-outside{
-    position: absolute;
-    top: 25%; /* в 0% от верхнего края поля  */
-    left: 25%; /* в 0% — от левого */
-    width: 50%; /* Ширина div — 50% от ширины поля */
-    height: 50%; /* высота — 50% от высоты поля */
-    background: white;
-    opacity: 0.75;
-    border-radius: 20%; /* округление углов */
-    border: solid 1.5px black; /* solid: рамка - сплошная линия */
+input {
+    font-size: 20px;
+    font-family: "Comic Sans MS", cursive;
 }
 
-.bottom-square-inside{
+p {
+    font-size: 30px;
+}
 
-    position: relative;
-    margin-left: auto;
-    margin-right: auto;
-    top: 1.25%;
-    width: 95%;
-    height: 95%;
-    background: #8c5656;
-    border-radius: 20%;
-    border: solid 1.5px black;
+form {
+    margin-left: 30px;
+    font-size: 25px;
+}
+
+a {
+    transition: 0.4s ease-in-out;
+}
+
+a:visited {
+    color: blueviolet;
+}
+
+a:link {
+    color: brown;
+}
+
+#table {
+    margin-top: 10px;
+    margin-left: 30px;
+    color: blue;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+#home {
+    margin-left: 80%;
+    font-style: italic;
 }
