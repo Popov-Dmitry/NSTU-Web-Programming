@@ -1,11 +1,30 @@
-.box{
+body {
+    background-color: bisque;
+}
+
+.card {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+    transform-style: preserve-3d;
+    transform-origin: center;
+    transition: transform 1s;
+}
+
+#card-front,
+#card-back {
     width: 200px;
     height: 200px;
     border:1px solid;
     margin: 5px;
-    background-color: darkolivegreen;
 }
 
-body{
-    background-color: bisque;
+#card-front {
+    background: cadetBlue;
+}
+
+#card-back {
+    background: orange;
+    display: none;
 }
