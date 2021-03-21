@@ -28,3 +28,21 @@ body {
     background: orange;
     display: none;
 }
+
+#info {
+    font-family: Calibri, serif;
+    font-size: 25px;
+}
+
+#time,
+#score,
+.text {
+    display: inline-block;
+}
+
+hr {
+    height: 1px;
+    border: 1px solid black;
+    background-color: black;
+    margin-bottom: 15px;
+}
