@@ -20,10 +20,6 @@ body {
     margin: 5px;
 }
 
-.card-front {
-    background: cadetBlue;
-}
-
 .card-back {
     background: orange;
     display: none;
