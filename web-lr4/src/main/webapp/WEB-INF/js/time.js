@@ -12,9 +12,10 @@ function time() {
     sec++;
 
 
-    if (sec === 5) {
+    if (sec === 3 && min === 0 && hour === 0) {
         $(".card-front").toggle("clip");
         $(".card-back").toggle("clip");
+        $(".card").css("pointer-events", "auto");
     }
 
 
