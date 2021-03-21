@@ -23,16 +23,16 @@ $(document).ready(function () {
     cards = shuffle(cards)
 
     cards.forEach(function(card) {
-        var elem = document.createElement('div');
+        var elem = document.createElement("div");
         elem.className = "card";
 
-        var front = document.createElement('div');
-        front.appendChild(document.createTextNode(card));
+        var front = document.createElement("IMG");
+        front.src = card;
         front.className = "card-front";
 
 
-        var back = document.createElement('div');
-        back.appendChild(document.createTextNode('BACK'));
+        var back = document.createElement("div");
+        back.appendChild(document.createTextNode(""));
         back.className = "card-back";
 
         elem.appendChild(front);
