@@ -22,9 +22,13 @@ $(document).ready(function () {
 
     cards = shuffle(cards)
 
+    let id = 0;
+
     cards.forEach(function(card) {
+
         var elem = document.createElement("div");
         elem.className = "card";
+        elem.id = "card" + id;
 
         var front = document.createElement("IMG");
         front.src = card;
@@ -32,7 +36,7 @@ $(document).ready(function () {
 
 
         var back = document.createElement("div");
-        back.appendChild(document.createTextNode(""));
+        //back.appendChild(document.createTextNode(""));
         back.className = "card-back";
 
         elem.appendChild(front);
@@ -40,5 +44,6 @@ $(document).ready(function () {
 
 
         document.querySelector('.card-container').appendChild(elem);
+        id++;
     })
 });
