@@ -21,7 +21,7 @@ function shuffle(array) {
 
 
 $(document).ready(function () {
-     cards = ["../img/1.jpg", '../img/2.jpg', '../img/3.jpg', '../img/4.jpg'];
+     cards = ["../img/1.jpg", '../img/2.jpg', '../img/3.jpg', '../img/4.jpg', '../img/5.jpg', '../img/6.jpg'];
 
 
     let id = 1;
@@ -59,7 +59,7 @@ $(document).ready(function () {
         st[j].appendChild(elem);
 
 
-        if ((id % 4) === 0)
+        if ((id % cards.length) === 0)
         {
             document.querySelector('.container-container').appendChild(st[j]);
             j++;
