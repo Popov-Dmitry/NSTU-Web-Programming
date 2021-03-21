@@ -1,3 +1,5 @@
+let cards;
+
 function shuffle(array) {
     let currentIndex = array.length, temporaryValue, randomIndex;
 
@@ -17,14 +19,25 @@ function shuffle(array) {
     return array;
 }
 
+
 $(document).ready(function () {
-    let cards = ["../img/1.jpg", '../img/2.jpg', '../img/3.jpg', '../img/4.jpg'];
+     cards = ["../img/1.jpg", '../img/2.jpg', '../img/3.jpg', '../img/4.jpg', '../img/5.jpg', '../img/6.jpg'];
 
-    cards = shuffle(cards)
 
-    let id = 0;
+    let id = 1;
+    let j=0;
+    let st = [];
+    let number = 2;
+    for (let i=0; i<number;i++) {
+        st[i] = document.createElement("div");
+        st[i].className = "card-container";
+    }
 
-    cards.forEach(function(card) {
+    for (let i=0; i<number; i++) {
+
+        cards = shuffle(cards)
+
+        cards.forEach(function(card) {
 
         var elem = document.createElement("div");
         elem.className = "card";
@@ -43,7 +56,16 @@ $(document).ready(function () {
         elem.appendChild(back);
 
 
-        document.querySelector('.card-container').appendChild(elem);
+        st[j].appendChild(elem);
+
+
+        if ((id % cards.length) === 0)
+        {
+            document.querySelector('.container-container').appendChild(st[j]);
+            j++;
+        }
+
         id++;
-    })
+        })
+    }
 });
