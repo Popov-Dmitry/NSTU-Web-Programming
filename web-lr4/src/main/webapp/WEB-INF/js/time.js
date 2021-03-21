@@ -11,18 +11,12 @@ $(document).ready(function () {
 function time() {
     sec++;
 
-    /*$.getScript("../js/placeCards.js", function(){alert("Загружено.");
-//используем скрипт здесь
 
-    if (sec === 5)
-    {
-        let cards = .getCards();
-        cards.forEach(function(card) {
-            $(".card-front", "#" + this.id).toggle("clip");
-            $(".card-back", "#" + this.id).toggle("clip");
-        })
+    if (sec === 5) {
+        $(".card-front").toggle("clip");
+        $(".card-back").toggle("clip");
     }
-    });*/
+
 
     if(sec === 60) {
         sec = 0;

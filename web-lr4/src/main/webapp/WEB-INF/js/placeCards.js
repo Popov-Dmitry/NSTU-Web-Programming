@@ -24,9 +24,16 @@ $(document).ready(function () {
      cards = ["../img/1.jpg", '../img/2.jpg', '../img/3.jpg', '../img/4.jpg'];
 
 
-    let id = 0;
+    let id = 1;
+    let j=0;
+    let st = [];
+    let number = 2;
+    for (let i=0; i<number;i++) {
+        st[i] = document.createElement("div");
+        st[i].className = "card-container";
+    }
 
-    for (let i=0; i<2; i++) {
+    for (let i=0; i<number; i++) {
 
         cards = shuffle(cards)
 
@@ -49,14 +56,16 @@ $(document).ready(function () {
         elem.appendChild(back);
 
 
-        document.querySelector('.card-container').appendChild(elem);
+        st[j].appendChild(elem);
 
+
+        if ((id % 4) === 0)
+        {
+            document.querySelector('.container-container').appendChild(st[j]);
+            j++;
+        }
 
         id++;
         })
     }
 });
-
-function getCards(){
-    return cards;
-}
