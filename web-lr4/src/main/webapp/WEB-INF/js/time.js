@@ -3,12 +3,27 @@ let min = 0;
 let sec = 0;
 let fullTime;
 
+
 $(document).ready(function () {
     setTimeout(time, 1000);
 });
 
 function time() {
     sec++;
+
+    /*$.getScript("../js/placeCards.js", function(){alert("Загружено.");
+//используем скрипт здесь
+
+    if (sec === 5)
+    {
+        let cards = .getCards();
+        cards.forEach(function(card) {
+            $(".card-front", "#" + this.id).toggle("clip");
+            $(".card-back", "#" + this.id).toggle("clip");
+        })
+    }
+    });*/
+
     if(sec === 60) {
         sec = 0;
         min++;
@@ -69,6 +84,8 @@ function time() {
             }
         }
     }
+
+
 
     $("#time").text(fullTime)
 
