@@ -31,7 +31,7 @@ $(document).ready(function () {
                                 this.style.opacity = "0.2";
 
                                 score = score + 10 * comboMultiplier;
-                                $("#score").text(score);
+                                $("#score").text(score).css("font-weight", "bold");
                                 comboMultiplier++;
                                 countOfRightCards++;
                         }
@@ -39,6 +39,7 @@ $(document).ready(function () {
                                 {
                                         $(".card").css("pointer-events", "none");
                                         comboMultiplier = 1;
+                                        $("#score").css("font-weight", "normal");
 
                                         setTimeout(()=>{
                                                 $(".card-front", "#" + this.id).toggle("clip");
