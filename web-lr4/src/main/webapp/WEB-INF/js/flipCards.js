@@ -23,19 +23,19 @@ $(document).ready(function () {
                         click++;
                 } else {
                         let src2 = $(".card-front", "#" + this.id).attr('src');
-                        if (src1 === src2)  // Выбрали верные картинки
+                        if (src1 === src2)
                         {
                                 card1.style.pointerEvents = "none";
                                 this.style.pointerEvents = "none";
-                                card1.style.opacity = 0.2;
-                                this.style.opacity = 0.2;
+                                card1.style.opacity = "0.2";
+                                this.style.opacity = "0.2";
 
                                 score = score + 10 * comboMultiplier;
                                 $("#score").text(score);
                                 comboMultiplier++;
                                 countOfRightCards++;
                         }
-                        else // Неверные 2 картинки
+                        else
                                 {
                                         $(".card").css("pointer-events", "none");
                                         comboMultiplier = 1;
@@ -53,7 +53,6 @@ $(document).ready(function () {
                 }
 
                 if(countOfRightCards === countOfCards) {
-                        console.log("Game over");
                         let time = $("#time").text();
                         $("body").empty();
 

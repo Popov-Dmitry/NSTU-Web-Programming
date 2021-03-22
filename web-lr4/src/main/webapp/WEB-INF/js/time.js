@@ -5,19 +5,16 @@ let fullTime;
 
 
 $(document).ready(function () {
-    setTimeout(time, 1000);
+    setTimeout(time, 4000);
+    setTimeout(()=>{
+        $(".card-front").toggle("clip");
+        $(".card-back").toggle("clip");
+        $(".card").css("pointer-events", "auto");
+    }, 3000);
 });
 
 function time() {
     sec++;
-
-
-    if (sec === 3 && min === 0 && hour === 0) {
-        $(".card-front").toggle("clip");
-        $(".card-back").toggle("clip");
-        $(".card").css("pointer-events", "auto");
-    }
-
 
     if(sec === 60) {
         sec = 0;
@@ -79,7 +76,6 @@ function time() {
             }
         }
     }
-
 
 
     $("#time").text(fullTime)
