@@ -10,17 +10,10 @@ public class Response {
 
         private boolean[] answerResults = new boolean[3];
 
-        public ResponseBuilder ok() {
-            //stringBuilder.append("HTTP/1.1 200 OK\n");
-            //System.out.println("HTTP/1.1 200 OK");
-            return this;
-        }
-
         public ResponseBuilder contentType(ContentType type) {
             switch (type) {
                 case HTML:
-                    //stringBuilder.append("Content-Type: text/html\n\n");
-                    //System.out.println("Content-Type: text/html\n\n");
+                    System.out.println("Content-Type: text/html");
                     return this;
             }
 
@@ -28,9 +21,11 @@ public class Response {
         }
 
         public ResponseBuilder setCookie() {
-            String cookie = stringBuilder.toString();
-            //System.out.println("Set-Cookie: test1=" + cookie + "\n\n");
-//            stringBuilder.insert(0, "Set-Cookie: test1=" + cookie + "\n\n");
+            Date date = new Date();
+            System.out.println("Set-Cookie: ans1=" + answerResults[0]);
+            System.out.println("Set-Cookie: ans2=" + answerResults[1]);
+            System.out.println("Set-Cookie: ans3=" + answerResults[2]);
+            System.out.println("Set-Cookie: date=" + date.toString() + "\n\n");
             return this;
         }
 
@@ -85,13 +80,6 @@ public class Response {
         }
 
         public void send() {
-            //String cookie = stringBuilder.toString();
-            //System.out.println("Set-Cookie: test1=" + "cookie" + "\n\n");
-            Date date = new Date();
-            System.out.println("Set-Cookie: ans1=" + answerResults[0]);
-            System.out.println("Set-Cookie: ans2=" + answerResults[1]);
-            System.out.println("Set-Cookie: ans3=" + answerResults[2]);
-            System.out.println("Set-Cookie: date=" + date.toString() + "\n\n");
             System.out.println(stringBuilder.toString());
         }
     }
@@ -100,11 +88,4 @@ public class Response {
         HTML
     }
 
-
-//    public static void send() {
-//        String output = "<html>" +
-//                "<p>Hi there </p>" +
-//                "</html>";
-//        System.out.println(output);
-//    }
 }
