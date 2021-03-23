@@ -12,26 +12,26 @@
 <h2 style="text-align: center;">Проверка знания директив web-сервера Apache</h2>
 <hr>
 
-<form> <!-- Тег <form> устанавливает форму на веб-странице, форма предназначена для обмена данными между пользователем и сервером -->
+<form action="http://localhost/cgi-bin/test.exe" method="get"> <!-- Тег <form> устанавливает форму на веб-странице, форма предназначена для обмена данными между пользователем и сервером -->
     <h1 style="font-size: 17px"><u>Вопрос № 1</u></h1>
     <h1 style="font-size: 17px">Как называется основной конфигурационный файл web-сервера Apache и где он располагается?</h1>
-    <input type="radio" name="1"> openssl.cnf в каталоге conf<br> <!-- Главным образом <input> предназначен для создания текстовых полей, различных кнопок, переключателей и флажков.  -->
-    <input type="radio" name="1"> charset.conv в каталоге bin<br>
-    <input type="radio" name="1"> httpd.conf в каталоге conf<br>  <!--Правильный ответ -->
+    <input type="radio" name="ans1" value="openssl.cnf"> openssl.cnf в каталоге conf<br> <!-- Главным образом <input> предназначен для создания текстовых полей, различных кнопок, переключателей и флажков.  -->
+    <input type="radio" name="ans1" value="charset.conv"> charset.conv в каталоге bin<br>
+    <input type="radio" name="ans1" value="httpd.conf"> httpd.conf в каталоге conf<br>  <!--Правильный ответ -->
 
     <h1 style="font-size: 17px"><u>Вопрос № 2</u></h1>
     <h1 style="font-size: 17px">В какой папке находятся дополнительные конфигурационные файлы?</h1>
-    <input type="radio" name="2">extra<br> <!-- Правильный ответ  -->
-    <input type="radio" name="2">original<br>
-    <input type="radio" name="2">lib<br>
+    <input type="radio" name="ans2" value="extra">extra<br> <!-- Правильный ответ  -->
+    <input type="radio" name="ans2" value="original">original<br>
+    <input type="radio" name="ans2" value="lib">lib<br>
 
     <h1 style="font-size: 17px"><u>Вопрос № 3</u></h1>
     <h1 style="font-size: 17px">Директива Options перечисляет список опций, применяемых к указанному каталогу. Опции могут иметь значения "...", "..." или любую комбинацию из "Indexes", "Includes", "FollowSymLinks", "ExecCGI" или "MultiViews".</h1>
-    <input type="checkbox">All<br> <!--Правильный ответ -->
-    <input type="checkbox">None<br><!--Правильный ответ -->
-    <input type="checkbox">Some<br>
+    <input type="checkbox" name="ans31" value="All">All<br> <!--Правильный ответ -->
+    <input type="checkbox" name="ans32" value="None">None<br><!--Правильный ответ -->
+    <input type="checkbox" name="ans33" value="Some">Some<br>
 
-    <br> <input type="button" value="Отправить"><br>
+    <br> <input type="submit" value="Отправить"><br>
 </form>
 
 
