@@ -31,12 +31,24 @@ public class RequestHandler {
             responseBuilder.endHtml().send();
         }
         if(requestMethod.equalsIgnoreCase("POST")) {
-            String str = "";
+            StringBuilder stringBuilder = new StringBuilder();
             Scanner sc = new Scanner(System.in);
             while (sc.hasNext()) {
-                str+= sc.next();
+                stringBuilder.append(sc.next());
             }
-            System.out.println(str);
+            String[] tmpParams = stringBuilder.toString().split("&");
+            List<String> params = new ArrayList<>();
+            for(int i = 0; i < tmpParams.length - 1; i++) {
+                if(i == 2) {
+                    params.add(tmpParams[i].split("[a][n][s][0-9]+[=]")[1] + tmpParams[i + 1].split("[a][n][s][0-9]+[=]")[1]);
+                    continue;
+                }
+                params.add(tmpParams[i].split("[a][n][s][0-9]+[=]")[1]);
+            }
+            for (int i = 0; i < params.size(); i++) {
+                responseBuilder.answerResult(Checker.check(params.get(i), i), i);
+            }
+            responseBuilder.endHtml().send();
         }
     }
 
