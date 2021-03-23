@@ -7,6 +7,8 @@ import java.util.Scanner;
 public class RequestHandler {
     public static void process() {
         String requestMethod = System.getenv("REQUEST_METHOD");
+        String cookie = System.getenv("HTTP_COOKIE");
+
 
         Response.ResponseBuilder responseBuilder = new Response.ResponseBuilder()
                 .ok()
@@ -28,7 +30,7 @@ public class RequestHandler {
             for (int i = 0; i < params.size(); i++) {
                 responseBuilder.answerResult(Checker.check(params.get(i), i), i);
             }
-            responseBuilder.endHtml().send();
+            responseBuilder.endHtml().setCookie().send();
         }
         if(requestMethod.equalsIgnoreCase("POST")) {
             StringBuilder stringBuilder = new StringBuilder();
@@ -48,7 +50,36 @@ public class RequestHandler {
             for (int i = 0; i < params.size(); i++) {
                 responseBuilder.answerResult(Checker.check(params.get(i), i), i);
             }
-            responseBuilder.endHtml().send();
+//            responseBuilder.endHtml().setCookie().send();
+
+            if(cookie.contains("ans1=true;")) {
+                responseBuilder.lastAnswer(1, " - верно\n");
+            }
+            else {
+                responseBuilder.lastAnswer(1, " - не верно\n");
+            }
+            if(cookie.contains("ans2=true;")) {
+                responseBuilder.lastAnswer(2, " - верно\n");
+            }
+            else {
+                responseBuilder.lastAnswer(2, " - не верно\n");
+            }
+            if(cookie.contains("ans3=true;")) {
+                responseBuilder.lastAnswer(3, " - верно\n");
+            }
+            else {
+                responseBuilder.lastAnswer(3, " - не верно\n");
+            }
+//            cookie.contains("ans2=true;");
+//            cookie.contains("ans3=true;");
+            String[] cookies = cookie.split(";");
+            for(int i = 0; i < cookies.length; i++) {
+                if(cookies[i].contains("date=")){
+                    responseBuilder.lastAnswer(4, cookies[i].split("=")[1]);
+                    break;
+                }
+            }
+            responseBuilder.endHtml().setCookie().send();
         }
     }
 
