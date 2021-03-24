@@ -19,10 +19,15 @@ public class RequestHandler {
             String queryString = System.getenv("QUERY_STRING");
             String[] tmpParams = queryString.split("&");
             List<String> params = new ArrayList<>();
-            for(int i = 0; i < tmpParams.length - 1; i++) {
+            for(int i = 0; i < tmpParams.length; i++) {
                 if(i == 2) {
-                    params.add(tmpParams[i].split("[a][n][s][0-9]+[=]")[1] + tmpParams[i + 1].split("[a][n][s][0-9]+[=]")[1]);
-                    continue;
+                    StringBuilder param3 = new StringBuilder();
+                    for(int j = 0; j < tmpParams.length - 2; j ++) {
+                        param3.append(tmpParams[i + j].split("[a][n][s][0-9]+[=]")[1]);
+                    }
+                    params.add(param3.toString());
+                    //params.add(tmpParams[i].split("[a][n][s][0-9]+[=]")[1] + tmpParams[i + 1].split("[a][n][s][0-9]+[=]")[1]);
+                    break;
                 }
                 params.add(tmpParams[i].split("[a][n][s][0-9]+[=]")[1]);
             }
@@ -67,10 +72,15 @@ public class RequestHandler {
             }
             String[] tmpParams = stringBuilder.toString().split("&");
             List<String> params = new ArrayList<>();
-            for(int i = 0; i < tmpParams.length - 1; i++) {
+            for(int i = 0; i < tmpParams.length; i++) {
                 if(i == 2) {
-                    params.add(tmpParams[i].split("[a][n][s][0-9]+[=]")[1] + tmpParams[i + 1].split("[a][n][s][0-9]+[=]")[1]);
-                    continue;
+                    StringBuilder param3 = new StringBuilder();
+                    for(int j = 0; j < tmpParams.length - 2; j ++) {
+                        param3.append(tmpParams[i + j].split("[a][n][s][0-9]+[=]")[1]);
+                    }
+                    params.add(param3.toString());
+                    //params.add(tmpParams[i].split("[a][n][s][0-9]+[=]")[1] + tmpParams[i + 1].split("[a][n][s][0-9]+[=]")[1]);
+                    break;
                 }
                 params.add(tmpParams[i].split("[a][n][s][0-9]+[=]")[1]);
             }
