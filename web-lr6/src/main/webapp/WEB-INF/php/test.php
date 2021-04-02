@@ -2,7 +2,7 @@
 
 $answers = array("httpd.conf", "extra", "All", "None");
 $checkedAnswers = array(0, 0, 0, 0);
-$response = array("верно", "верно", "верно");
+$response = array("не верно", "не верно", "не верно");
 
 $i = 0;
 foreach($_REQUEST as $k=>$v) {
@@ -38,5 +38,12 @@ echo "<html>
     <p>Вы ответили $response[2] на 3 вопрос</p>
 </body>
 </html>";
+
+$filename = "results.txt";
+$results = "Вы ответили $response[0] на 1 вопрос\n" .
+    "Вы ответили $response[1] на 2 вопрос\n" .
+    "Вы ответили $response[2] на 3 вопрос\n" .
+    "Дата прохождения теста: " . date("d-m-Y H:i:s") . "\n";
+file_put_contents($filename, $results);
 
 ?>
