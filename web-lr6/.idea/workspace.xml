@@ -5,6 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="edc5dfaf-7de3-4957-abd4-484879cd87f8" name="Default Changelist" comment="">
+      <change afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/php/test.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -18,8 +19,11 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
   </component>
+  <component name="PhpWorkspaceProjectConfiguration" interpreter_name="PHP" />
   <component name="ProjectId" id="1qc9CYAVCwXUyEZS6rZlhTDGD8d" />
-  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -30,8 +34,15 @@
     <property name="SHARE_PROJECT_CONFIGURATION_FILES" value="true" />
     <property name="WebServerToolWindowFactoryState" value="false" />
     <property name="aspect.path.notification.shown" value="true" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$/../../../Programs/PHP/php.ini" />
     <property name="nodejs_package_manager_path" value="npm" />
     <property name="settings.editor.selected.configurable" value="preferences.pluginManager" />
+  </component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="E:\JavaProjects\web-lr\web-lr6\src\main\webapp\WEB-INF" />
+      <recent name="E:\JavaProjects\web-lr\web-lr6\src\main\webapp\WEB-INF\views" />
+    </key>
   </component>
   <component name="RunManager">
     <configuration default="true" type="ArquillianTestNG" factoryName="" nameIsGenerated="true">
@@ -57,7 +68,7 @@
       <option name="presentableId" value="Default" />
       <updated>1617367884248</updated>
       <workItem from="1617367885830" duration="747000" />
-      <workItem from="1617368667842" duration="451000" />
+      <workItem from="1617368667842" duration="7227000" />
     </task>
     <task id="LOCAL-00001" summary="[STUDY-67] Init project">
       <created>1617368204271</created>
@@ -66,7 +77,14 @@
       <option name="project" value="LOCAL" />
       <updated>1617368204271</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="[STUDY-67] Added html document">
+      <created>1617369180872</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1617369180872</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -76,6 +94,7 @@
     <option name="CHECK_CODE_SMELLS_BEFORE_PROJECT_COMMIT" value="false" />
     <option name="CHECK_NEW_TODO" value="false" />
     <MESSAGE value="[STUDY-67] Init project" />
-    <option name="LAST_COMMIT_MESSAGE" value="[STUDY-67] Init project" />
+    <MESSAGE value="[STUDY-67] Added html document" />
+    <option name="LAST_COMMIT_MESSAGE" value="[STUDY-67] Added html document" />
   </component>
 </project>
