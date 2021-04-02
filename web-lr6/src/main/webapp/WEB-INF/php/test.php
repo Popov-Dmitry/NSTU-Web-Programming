@@ -36,6 +36,8 @@ echo "<html>
     <p>Вы ответили $response[0] на 1 вопрос</p>
     <p>Вы ответили $response[1] на 2 вопрос</p>
     <p>Вы ответили $response[2] на 3 вопрос</p>
+    <br>
+    <a href='results.txt' download=''>Скачать файл с результатами тестирования</a>
 </body>
 </html>";
 
