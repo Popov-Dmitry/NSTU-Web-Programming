@@ -5,8 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="edc5dfaf-7de3-4957-abd4-484879cd87f8" name="Default Changelist" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/php/test.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/php/test.php" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/php/test.php" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -68,7 +68,7 @@
       <option name="presentableId" value="Default" />
       <updated>1617367884248</updated>
       <workItem from="1617367885830" duration="747000" />
-      <workItem from="1617368667842" duration="7227000" />
+      <workItem from="1617368667842" duration="7994000" />
     </task>
     <task id="LOCAL-00001" summary="[STUDY-67] Init project">
       <created>1617368204271</created>
@@ -84,7 +84,14 @@
       <option name="project" value="LOCAL" />
       <updated>1617369180872</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="[STUDY-67] Added checking for answers">
+      <created>1617381681659</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1617381681659</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -95,6 +102,7 @@
     <option name="CHECK_NEW_TODO" value="false" />
     <MESSAGE value="[STUDY-67] Init project" />
     <MESSAGE value="[STUDY-67] Added html document" />
-    <option name="LAST_COMMIT_MESSAGE" value="[STUDY-67] Added html document" />
+    <MESSAGE value="[STUDY-67] Added checking for answers" />
+    <option name="LAST_COMMIT_MESSAGE" value="[STUDY-67] Added checking for answers" />
   </component>
 </project>
