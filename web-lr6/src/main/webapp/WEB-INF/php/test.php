@@ -1,16 +1,17 @@
 <?php
-
 $answers = array("httpd.conf", "extra", "All", "None");
 $checkedAnswers = array(0, 0, 0, 0);
 $response = array("не верно", "не верно", "не верно");
 
 $i = 0;
+$countOfRightAnswers = 0;
 foreach($_REQUEST as $k=>$v) {
     if($v == $answers[$i]) {
         if($i < 2) {
             $response[$i] = "верно";
         }
         $checkedAnswers[$i] = 1;
+        $countOfRightAnswers++;
     }
     else {
         if($i < 2) {
@@ -28,6 +29,8 @@ else {
     $response[2] = "не верно";
 }
 
+session_start();
+$_SESSION['result'] = array(0, $countOfRightAnswers * 90, $countOfRightAnswers * 90, 360);
 
 echo "<html>
 <head>
