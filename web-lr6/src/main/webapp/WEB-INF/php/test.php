@@ -28,6 +28,7 @@ else {
     $response[2] = "не верно";
 }
 
+
 echo "<html>
 <head>
 <title>Результаты тестирования</title>
@@ -37,6 +38,9 @@ echo "<html>
     <p>Вы ответили $response[1] на 2 вопрос</p>
     <p>Вы ответили $response[2] на 3 вопрос</p>
     <br>
+    <img src=image.php>
+	<br>
+	<br>
     <a href='results.txt' download=''>Скачать файл с результатами тестирования</a>
 </body>
 </html>";
