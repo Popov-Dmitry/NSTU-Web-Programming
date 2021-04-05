@@ -2,19 +2,19 @@
 
 <select>
     <option>
-        <data>Пункт 1.1</data>
-        <data>Пункт 1.2</data>
+        <data>Item 1.1</data>
+        <data>Item 1.2</data>
     </option>
     <option>
-        <data>Пункт 2.1</data>
-        <data>Пункт 2.2</data>
-        <data>Пункт 2.3</data>
+        <data>Item 2.1</data>
+        <data>Item 2.2</data>
+        <data>Item 2.3</data>
     </option>
     <option>
-        <data>Пункт 3.1</data>
+        <data>Item 3.1</data>
     </option>
     <option>
-        <data>Пункт 4.1</data>
-        <data>Пункт 4.2</data>
+        <data>Item 4.1</data>
+        <data>Item 4.2</data>
     </option>
 </select>

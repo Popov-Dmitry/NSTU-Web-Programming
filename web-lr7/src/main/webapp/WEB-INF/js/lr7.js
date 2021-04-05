@@ -1,5 +1,5 @@
 
-function startAjax(url){
+function startAjax(url, value){
     var request;
     if(window.XMLHttpRequest){
         request = new XMLHttpRequest();
@@ -9,20 +9,27 @@ function startAjax(url){
         return;
     }
 
-    request.onreadystatechange = function() {
-                if(request.status===200) {
 
-                    var select = request.responseXML.getElementsByTagName("select")[0].children;
-                    var option = select[0];
-                    var data = option.children;
+    request.onreadystatechange = function() {
+
+                if(request.status===200 && request.readyState === 4) {
+                    let data = request
+                        .responseXML
+                        .getElementsByTagName("select")[0]
+                        .children[value]
+                        .children;
+
+                    document.getElementById("select_2").innerHTML = "";
                     for (var i = 0; i < data.length; i++) {
-                        document.getElementById("select_2").appendChild(data[i]);
+                        let opt = document.createElement("option");
+                        opt.textContent = data[i].textContent;
+                        console.log(data[i]);
+                        document.getElementById("select_2").appendChild(opt);
                     }
                 }
                 else if(request.status===404) {
                     alert("Ошибка: запрашиваемый скрипт не найден!");
                 }
-                else alert("Ошибка: сервер вернул статус: "+ request.status);
 
     }
     request.open ('GET', url, true);
