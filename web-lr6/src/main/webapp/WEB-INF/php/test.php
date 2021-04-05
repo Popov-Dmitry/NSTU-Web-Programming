@@ -48,6 +48,7 @@ echo "<html>
 </body>
 </html>";
 
+date_default_timezone_set("Asia/Novosibirsk");
 $filename = "results.txt";
 $results = "Вы ответили $response[0] на 1 вопрос\n" .
     "Вы ответили $response[1] на 2 вопрос\n" .
