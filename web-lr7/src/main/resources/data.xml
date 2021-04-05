@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<select>
+    <option>
+        <data>Item 1.1</data>
+        <data>Item 1.2</data>
+    </option>
+    <option>
+        <data>Item 2.1</data>
+        <data>Item 2.2</data>
+        <data>Item 2.3</data>
+    </option>
+    <option>
+        <data>Item 3.1</data>
+    </option>
+    <option>
+        <data>Item 4.1</data>
+        <data>Item 4.2</data>
+    </option>
+</select>
