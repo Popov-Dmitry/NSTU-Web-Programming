@@ -1,6 +1,7 @@
+let isChanged = false;
 
 function startAjax(url, value){
-    var request;
+    let request;
     if(window.XMLHttpRequest){
         request = new XMLHttpRequest();
     } else if(window.ActiveXObject){
@@ -9,6 +10,10 @@ function startAjax(url, value){
         return;
     }
 
+    if(value !== "choose" && !isChanged) {
+        isChanged = true;
+        document.getElementById("select_1").children[0].remove();
+    }
 
     request.onreadystatechange = function() {
 
@@ -23,7 +28,6 @@ function startAjax(url, value){
                     for (var i = 0; i < data.length; i++) {
                         let opt = document.createElement("option");
                         opt.textContent = data[i].textContent;
-                        console.log(data[i]);
                         document.getElementById("select_2").appendChild(opt);
                     }
                 }
